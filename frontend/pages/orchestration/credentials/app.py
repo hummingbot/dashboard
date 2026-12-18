@@ -160,7 +160,7 @@ def add_credentials_section():
         # Define custom XRPL fields with default values
         xrpl_fields = {
             "xrpl_secret_key": "",
-            "wss_node_urls": "wss://xrplcluster.com,wss://s1.ripple.com,wss://s2.ripple.com",
+            "wss_node_urls": "wss://xrplcluster.com,wss://s1.ripple.com,wss://s2.ripple.com,wss://mesh.challenger.sh",
         }
 
         # Display XRPL-specific fields
